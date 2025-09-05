@@ -1,26 +1,38 @@
-2025-09-05 13:09:02,732 - [MCP server] - MCP Server starting on ws://localhost:8765
+2025-09-05 14:11:51,822 - [MCP server] - MCP Server starting on ws://localhost:8765
+2025-09-05 14:11:51,882 - [MCP server] - server listening on [::1]:8765
+2025-09-05 14:11:51,882 - [MCP server] - server listening on 127.0.0.1:8765
+2025-09-05 14:11:54,163 - [MCP server] - connection open
+2025-09-05 14:11:54,163 - [MCP server] - connection handler failed
 Traceback (most recent call last):
-  File "d:\GenAIProjects\realtime-ai-agents-mcp\mcp_server\server.py", line 60, in <module>
-    asyncio.run(main())
-    ~~~~~~~~~~~^^^^^^^^
-  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
-    return runner.run(main)
-           ~~~~~~~~~~^^^^^^
-  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
-    return self._loop.run_until_complete(task)
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
-  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
-    return future.result()
-           ~~~~~~~~~~~~~^^
-  File "d:\GenAIProjects\realtime-ai-agents-mcp\mcp_server\server.py", line 56, in main
-    async with websockets.serve(handler, "localhost", 8765):
-               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python313\Lib\site-packages\websockets\asyncio\server.py", line 813, in __aenter__
-    return await self
-           ^^^^^^^^^^
-  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python313\Lib\site-packages\websockets\asyncio\server.py", line 831, in __await_impl__
-    server = await self.create_server
-             ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 1622, in create_server
-    raise OSError(err.errno, msg) from None
-OSError: [Errno 10048] error while attempting to bind on address ('::1', 8765, 0, 0): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python313\Lib\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: handler() missing 1 required positional argument: 'path'
+2025-09-05 14:11:54,164 - [MCP server] - connection open
+2025-09-05 14:11:54,165 - [MCP server] - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python313\Lib\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: handler() missing 1 required positional argument: 'path'
+2025-09-05 14:11:54,165 - [MCP server] - connection open
+2025-09-05 14:11:54,165 - [MCP server] - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python313\Lib\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: handler() missing 1 required positional argument: 'path'
+2025-09-05 14:11:54,166 - [MCP server] - connection open
+2025-09-05 14:11:54,166 - [MCP server] - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python313\Lib\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: handler() missing 1 required positional argument: 'path'
+2025-09-05 14:11:56,891 - [MCP server] - connection open
+2025-09-05 14:11:56,891 - [MCP server] - connection handler failed
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python313\Lib\site-packages\websockets\asyncio\server.py", line 376, in conn_handler
+    await self.handler(connection)
+          ~~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: handler() missing 1 required positional argument: 'path'
